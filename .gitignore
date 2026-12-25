@@ -1,0 +1,9 @@
+# Compiled binaries and runtime artifacts
+*_amd64
+*_arm64
+*.exe
+*.db
+*.log
+.tmp/
+daed-linux-arm64/
+wing.db
